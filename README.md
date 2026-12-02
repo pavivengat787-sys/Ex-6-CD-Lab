@@ -1,7 +1,7 @@
 # Ex-6-IMPLEMENTATION-OF-THE-BACK-END-OF-THE-COMPILER-
 ## IMPLEMENTATION OF THE BACK END OF THE COMPILER 
 # Date : 30-11-2026
-# Register Number: 212225040083
+# Register Number: 212225040297
 # Aim :
 To write a program to implement the back end of the compiler.
 # ALGORITHM:
